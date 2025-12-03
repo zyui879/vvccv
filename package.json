@@ -1,0 +1,23 @@
+{
+  "name": "url-inspector-cloudflare-worker",
+  "version": "1.0.0",
+  "description": "URL Inspector API for Cloudflare Workers",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:generate": "wrangler d1 migrations create url-inspector-db",
+    "db:migrate": "wrangler d1 migrations apply url-inspector-db",
+    "db:migrate:local": "wrangler d1 migrations apply url-inspector-db --local",
+    "tail": "wrangler tail"
+  },
+  "dependencies": {
+    "esbuild": "^0.27.0",
+    "hono": "^4.10.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241022.0",
+    "typescript": "^5.5.0",
+    "wrangler": "^4.51.0"
+  }
+}
